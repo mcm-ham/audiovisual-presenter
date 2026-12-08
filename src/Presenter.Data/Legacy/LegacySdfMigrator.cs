@@ -16,7 +16,7 @@ public record MigrationResult(MigrationStatus Status, LegacyImporter.ImportCount
 
 /// <summary>
 /// One-time migration from the legacy Database.sdf: runs the net48 Presenter.SdfExport
-/// tool (SQL CE cannot be read from .NET 10 directly) to produce JSON, then imports it.
+/// tool (SQL CE cannot be read from .NET 11 directly) to produce JSON, then imports it.
 /// </summary>
 public static class LegacySdfMigrator
 {

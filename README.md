@@ -6,7 +6,7 @@ Main Website: [http://www.minsoft.org](http://www.minsoft.org)
 
 ## Building
 
-Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download).
+Requires the [.NET 11 SDK](https://dotnet.microsoft.com/download).
 
 
 ```

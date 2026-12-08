@@ -9,7 +9,7 @@ namespace Presenter.SdfExport
     /// <summary>
     /// One-time exporter: reads a legacy SQL Server Compact Database.sdf and writes its
     /// Schedules/Items/Flags to JSON for import into the new SQLite database.
-    /// Runs on .NET Framework 4.8 because the SQL CE provider does not run on .NET 10.
+    /// Runs on .NET Framework 4.8 because the SQL CE provider does not run on .NET 11.
     /// The JSON shape must stay in sync with Presenter.Data/Legacy/LegacyDatabaseDto.cs.
     ///
     /// Usage: Presenter.SdfExport &lt;input.sdf&gt; &lt;output.json&gt;

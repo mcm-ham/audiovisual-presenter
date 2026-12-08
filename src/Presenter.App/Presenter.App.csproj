@@ -2,11 +2,11 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <!-- windows TFM only on Windows so the COM engine (net10.0-windows) can be referenced there;
-         plain net10.0 everywhere else. The windows TFM also defines the WINDOWS constant used
+    <!-- windows TFM only on Windows so the COM engine (net11.0-windows) can be referenced there;
+         plain net11.0 everywhere else. The windows TFM also defines the WINDOWS constant used
          by the platform-gated code paths. -->
-    <TargetFramework Condition="$([MSBuild]::IsOSPlatform('Windows'))">net10.0-windows</TargetFramework>
-    <TargetFramework Condition="!$([MSBuild]::IsOSPlatform('Windows'))">net10.0</TargetFramework>
+    <TargetFramework Condition="$([MSBuild]::IsOSPlatform('Windows'))">net11.0-windows</TargetFramework>
+    <TargetFramework Condition="!$([MSBuild]::IsOSPlatform('Windows'))">net11.0</TargetFramework>
     <Nullable>disable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>Presenter</AssemblyName>
@@ -40,7 +40,7 @@
     <!-- build-order only: the net48 exporter ships alongside the app for legacy DB migration -->
     <ProjectReference Include="..\Presenter.SdfExport\Presenter.SdfExport.csproj" ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" />
     <!-- Windows Search integration in the library search box -->
-    <PackageReference Include="System.Data.OleDb" Version="10.0.0" />
+    <PackageReference Include="System.Data.OleDb" Version="11.0.0" />
   </ItemGroup>
 
   <!-- the localized labels under Resources\ (base name Presenter.Resources.Labels, carried over
